@@ -1,14 +1,14 @@
 {
   "results": {
     "closed": {
-      "total_matches": 698,
+      "total_matches": 706,
       "players": {
         "wabbit": {
-          "current_elo": 965.7,
-          "matches_played": 395,
-          "wins": 165,
-          "losses": 230,
-          "win_rate": 41.8,
+          "current_elo": 950.7,
+          "matches_played": 403,
+          "wins": 168,
+          "losses": 235,
+          "win_rate": 41.7,
           "history": [
             {
               "match_id": 282211887,
@@ -2774,14 +2774,70 @@
               "map": "Arena",
               "won": false,
               "elo_after": 965.7
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 950.0
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 970.1
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 956.6
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 976.2
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 994.1
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 977.2
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 963.2
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 950.7
             }
           ]
         },
         "SauronSlayer": {
-          "current_elo": 1044.0,
-          "matches_played": 562,
-          "wins": 294,
-          "losses": 268,
+          "current_elo": 1036.0,
+          "matches_played": 570,
+          "wins": 298,
+          "losses": 272,
           "win_rate": 52.3,
           "history": [
             {
@@ -6717,15 +6773,71 @@
               "map": "Arena",
               "won": true,
               "elo_after": 1044.0
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1059.1
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1039.0
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1052.6
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1033.0
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1015.1
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 997.3
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1017.7
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1036.0
             }
           ]
         },
         "zubair": {
-          "current_elo": 970.9,
-          "matches_played": 535,
-          "wins": 245,
-          "losses": 290,
-          "win_rate": 45.8,
+          "current_elo": 1010.1,
+          "matches_played": 543,
+          "wins": 250,
+          "losses": 293,
+          "win_rate": 46.0,
           "history": [
             {
               "match_id": 286642429,
@@ -10471,15 +10583,71 @@
               "map": "Arena",
               "won": true,
               "elo_after": 970.9
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 989.4
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1007.8
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 992.5
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1010.5
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1026.9
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1042.4
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1025.4
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1010.1
             }
           ]
         },
         "l.inc": {
-          "current_elo": 943.9,
-          "matches_played": 537,
-          "wins": 251,
-          "losses": 286,
-          "win_rate": 46.7,
+          "current_elo": 977.2,
+          "matches_played": 544,
+          "wins": 255,
+          "losses": 289,
+          "win_rate": 46.9,
           "history": [
             {
               "match_id": 282211887,
@@ -14239,14 +14407,63 @@
               "map": "Arena",
               "won": false,
               "elo_after": 943.9
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 964.3
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 951.0
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 970.8
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 989.0
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1006.3
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 990.9
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 977.2
             }
           ]
         },
         "toXic": {
-          "current_elo": 1005.5,
-          "matches_played": 463,
-          "wins": 286,
-          "losses": 177,
+          "current_elo": 1025.7,
+          "matches_played": 468,
+          "wins": 289,
+          "losses": 179,
           "win_rate": 61.8,
           "history": [
             {
@@ -17489,15 +17706,50 @@
               "map": "Arena",
               "won": false,
               "elo_after": 1005.5
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 988.0
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1006.5
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 991.2
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1009.3
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1025.7
             }
           ]
         },
         "Strength & Honour": {
-          "current_elo": 1100.0,
-          "matches_played": 120,
-          "wins": 71,
-          "losses": 49,
-          "win_rate": 59.2,
+          "current_elo": 1083.6,
+          "matches_played": 126,
+          "wins": 74,
+          "losses": 52,
+          "win_rate": 58.7,
           "history": [
             {
               "match_id": 476343869,
@@ -18338,6 +18590,48 @@
               "map": "Arena",
               "won": true,
               "elo_after": 1100.0
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1078.2
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1090.1
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1068.9
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1049.4
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1067.4
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1083.6
             }
           ]
         },
@@ -20430,11 +20724,11 @@
           ]
         },
         "NaKiyaKar": {
-          "current_elo": 906.5,
-          "matches_played": 308,
-          "wins": 155,
-          "losses": 153,
-          "win_rate": 50.3,
+          "current_elo": 904.7,
+          "matches_played": 316,
+          "wins": 158,
+          "losses": 158,
+          "win_rate": 50.0,
           "history": [
             {
               "match_id": 291086103,
@@ -22591,15 +22885,71 @@
               "map": "Arena",
               "won": false,
               "elo_after": 906.5
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 927.8
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 913.6
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 932.9
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 918.8
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 906.1
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 927.0
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 915.2
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 904.7
             }
           ]
         },
         "neXus": {
-          "current_elo": 1105.4,
-          "matches_played": 173,
-          "wins": 104,
-          "losses": 69,
-          "win_rate": 60.1,
+          "current_elo": 1053.8,
+          "matches_played": 181,
+          "wins": 107,
+          "losses": 74,
+          "win_rate": 59.1,
           "history": [
             {
               "match_id": 386442616,
@@ -23811,6 +24161,62 @@
               "map": "Arena",
               "won": true,
               "elo_after": 1105.4
+            },
+            {
+              "match_id": 521197021,
+              "date": "2026-11-14T22:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1083.6
+            },
+            {
+              "match_id": 521208028,
+              "date": "2026-11-14T22:52:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1062.4
+            },
+            {
+              "match_id": 521214310,
+              "date": "2026-11-14T23:22:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1075.0
+            },
+            {
+              "match_id": 521222617,
+              "date": "2026-11-15T00:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1054.4
+            },
+            {
+              "match_id": 521229061,
+              "date": "2026-11-15T00:46:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1035.6
+            },
+            {
+              "match_id": 522541409,
+              "date": "2026-11-20T23:03:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1016.8
+            },
+            {
+              "match_id": 522550492,
+              "date": "2026-11-20T23:48:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1036.3
+            },
+            {
+              "match_id": 522557031,
+              "date": "2026-11-21T00:27:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1053.8
             }
           ]
         },
