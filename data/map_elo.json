@@ -6839,7 +6839,7 @@
     }
   },
   "Arena": {
-    "total_matches": 435,
+    "total_matches": 436,
     "players": {
       "wabbit": {
         "current_elo": 915.3,
@@ -10352,11 +10352,11 @@
         ]
       },
       "zubair": {
-        "current_elo": 1034.2,
-        "matches_played": 343,
+        "current_elo": 1019.2,
+        "matches_played": 344,
         "wins": 147,
-        "losses": 196,
-        "win_rate": 42.9,
+        "losses": 197,
+        "win_rate": 42.7,
         "history": [
           {
             "match_id": 286642429,
@@ -12415,6 +12415,12 @@
             "date": "2026-11-29T00:22:00+00:00",
             "won": false,
             "elo_after": 1034.2
+          },
+          {
+            "match_id": 525526094,
+            "date": "2026-12-04T20:36:00+00:00",
+            "won": false,
+            "elo_after": 1019.2
           }
         ]
       },
@@ -16343,11 +16349,11 @@
         ]
       },
       "Strength & Honour": {
-        "current_elo": 1057.3,
-        "matches_played": 117,
-        "wins": 70,
+        "current_elo": 1072.3,
+        "matches_played": 118,
+        "wins": 71,
         "losses": 47,
-        "win_rate": 59.8,
+        "win_rate": 60.2,
         "history": [
           {
             "match_id": 476343869,
@@ -17050,6 +17056,12 @@
             "date": "2026-11-28T00:02:00+00:00",
             "won": false,
             "elo_after": 1057.3
+          },
+          {
+            "match_id": 525526094,
+            "date": "2026-12-04T20:36:00+00:00",
+            "won": true,
+            "elo_after": 1072.3
           }
         ]
       },

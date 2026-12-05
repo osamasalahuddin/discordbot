@@ -9639,6 +9639,258 @@
         }
       ],
       "ladder": "unranked"
+    },
+    {
+      "match_id": 524915146,
+      "map": "Arena",
+      "duration": "41m 04s",
+      "exact_time": "Dec. 1, 2026, 8:35 p.m.",
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/13009071/",
+              "name": "oldnoob2024",
+              "rating": 1357,
+              "rating_change": 13,
+              "civ": "shu",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1257,
+              "rating_change": 15,
+              "civ": "magyars",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/464961/",
+              "name": "p3stil3nc3",
+              "rating": 1387,
+              "rating_change": 12,
+              "civ": "muisca",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/886721/",
+              "name": "'lu",
+              "rating": 1415,
+              "rating_change": 11,
+              "civ": "bohemians",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/12271336/",
+              "name": "Alp_Arslan",
+              "rating": 1331,
+              "rating_change": -15,
+              "civ": "muisca",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12118813/",
+              "name": "Bozo_06",
+              "rating": 1273,
+              "rating_change": -12,
+              "civ": "wei",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12118802/",
+              "name": "Gazel",
+              "rating": 1194,
+              "rating_change": -10,
+              "civ": "celts",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12192054/",
+              "name": "Janissary",
+              "rating": 1327,
+              "rating_change": -14,
+              "civ": "romans",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 525135236,
+      "map": "Gold Rush",
+      "duration": "38m 39s",
+      "exact_time": "Dec. 2, 2026, 10:16 p.m.",
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/510521/",
+              "name": "Ghost",
+              "rating": 1315,
+              "rating_change": 17,
+              "civ": "wu",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1276,
+              "rating_change": 19,
+              "civ": "berbers",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/3877293/",
+              "name": "_EA_Baer",
+              "rating": 1191,
+              "rating_change": 21,
+              "civ": "gurjaras",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/3825757/",
+              "name": "Deidarah",
+              "rating": 1271,
+              "rating_change": -17,
+              "civ": "italians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12305502/",
+              "name": "JonnyBravo",
+              "rating": 1361,
+              "rating_change": -20,
+              "civ": "goths",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/920680/",
+              "name": "now we have the Salad",
+              "rating": 1349,
+              "rating_change": -20,
+              "civ": "bengalis",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 525143005,
+      "map": "Team Islands",
+      "duration": "56m 08s",
+      "exact_time": "Dec. 2, 2026, 11:02 p.m.",
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/3825757/",
+              "name": "Deidarah",
+              "rating": 1254,
+              "rating_change": -15,
+              "civ": "japanese",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12305502/",
+              "name": "JonnyBravo",
+              "rating": 1341,
+              "rating_change": -18,
+              "civ": "mongols",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1295,
+              "rating_change": -16,
+              "civ": "bulgarians",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/3877293/",
+              "name": "_EA_Baer",
+              "rating": 1212,
+              "rating_change": 19,
+              "civ": "magyars",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/510521/",
+              "name": "Ghost",
+              "rating": 1332,
+              "rating_change": 15,
+              "civ": "koreans",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/920680/",
+              "name": "now we have the Salad",
+              "rating": 1329,
+              "rating_change": 15,
+              "civ": "vikings",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 525526094,
+      "map": "Arena",
+      "duration": "50m 53s",
+      "exact_time": "Dec. 4, 2026, 8:36 p.m.",
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/12667372/",
+              "name": "zubair",
+              "rating": 1256,
+              "rating_change": -14,
+              "civ": "goths",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/4607974/",
+              "name": "Strength & Honour",
+              "rating": 1305,
+              "rating_change": 14,
+              "civ": "lithuanians",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
     }
   ]
 }
