@@ -1,14 +1,14 @@
 {
   "results": {
     "closed": {
-      "total_matches": 718,
+      "total_matches": 721,
       "players": {
         "wabbit": {
-          "current_elo": 930.6,
-          "matches_played": 408,
-          "wins": 169,
+          "current_elo": 985.5,
+          "matches_played": 411,
+          "wins": 172,
           "losses": 239,
-          "win_rate": 41.4,
+          "win_rate": 41.8,
           "history": [
             {
               "match_id": 282211887,
@@ -2865,15 +2865,36 @@
               "map": "Arena",
               "won": true,
               "elo_after": 930.6
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 951.0
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 969.1
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": true,
+              "elo_after": 985.5
             }
           ]
         },
         "SauronSlayer": {
-          "current_elo": 956.3,
-          "matches_played": 580,
-          "wins": 300,
-          "losses": 280,
-          "win_rate": 51.7,
+          "current_elo": 948.9,
+          "matches_played": 583,
+          "wins": 301,
+          "losses": 282,
+          "win_rate": 51.6,
           "history": [
             {
               "match_id": 288511934,
@@ -6934,15 +6955,36 @@
               "map": "Arena",
               "won": true,
               "elo_after": 956.3
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 975.6
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 961.8
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": false,
+              "elo_after": 948.9
             }
           ]
         },
         "zubair": {
-          "current_elo": 1031.4,
-          "matches_played": 552,
-          "wins": 256,
-          "losses": 296,
-          "win_rate": 46.4,
+          "current_elo": 1041.2,
+          "matches_played": 555,
+          "wins": 258,
+          "losses": 297,
+          "win_rate": 46.5,
           "history": [
             {
               "match_id": 286642429,
@@ -10807,15 +10849,36 @@
               "map": "Arena",
               "won": false,
               "elo_after": 1031.4
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1012.2
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1027.5
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": true,
+              "elo_after": 1041.2
             }
           ]
         },
         "l.inc": {
-          "current_elo": 965.3,
-          "matches_played": 554,
+          "current_elo": 952.3,
+          "matches_played": 555,
           "wins": 259,
-          "losses": 295,
-          "win_rate": 46.8,
+          "losses": 296,
+          "win_rate": 46.7,
           "history": [
             {
               "match_id": 282211887,
@@ -14694,15 +14757,22 @@
               "map": "Arena",
               "won": false,
               "elo_after": 965.3
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": false,
+              "elo_after": 952.3
             }
           ]
         },
         "toXic": {
-          "current_elo": 1104.5,
-          "matches_played": 479,
-          "wins": 298,
+          "current_elo": 1125.7,
+          "matches_played": 481,
+          "wins": 300,
           "losses": 181,
-          "win_rate": 62.2,
+          "win_rate": 62.4,
           "history": [
             {
               "match_id": 282211887,
@@ -18056,15 +18126,29 @@
               "map": "Arena",
               "won": false,
               "elo_after": 1104.5
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1115.7
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": true,
+              "elo_after": 1125.7
             }
           ]
         },
         "Strength & Honour": {
-          "current_elo": 1085.1,
-          "matches_played": 134,
+          "current_elo": 1029.1,
+          "matches_played": 137,
           "wins": 79,
-          "losses": 55,
-          "win_rate": 59.0,
+          "losses": 58,
+          "win_rate": 57.7,
           "history": [
             {
               "match_id": 476343869,
@@ -19003,6 +19087,27 @@
               "map": "Arena",
               "won": true,
               "elo_after": 1085.1
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1063.6
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 1045.7
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": false,
+              "elo_after": 1029.1
             }
           ]
         },
@@ -21095,11 +21200,11 @@
           ]
         },
         "NaKiyaKar": {
-          "current_elo": 971.7,
-          "matches_played": 326,
+          "current_elo": 930.3,
+          "matches_played": 329,
           "wins": 163,
-          "losses": 163,
-          "win_rate": 50.0,
+          "losses": 166,
+          "win_rate": 49.5,
           "history": [
             {
               "match_id": 291086103,
@@ -23382,15 +23487,36 @@
               "map": "Arena",
               "won": true,
               "elo_after": 971.7
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 955.2
+            },
+            {
+              "match_id": 527126698,
+              "date": "2026-12-11T22:12:00+00:00",
+              "map": "Arena",
+              "won": false,
+              "elo_after": 942.3
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": false,
+              "elo_after": 930.3
             }
           ]
         },
         "neXus": {
-          "current_elo": 997.1,
-          "matches_played": 186,
-          "wins": 108,
+          "current_elo": 1028.8,
+          "matches_played": 188,
+          "wins": 110,
           "losses": 78,
-          "win_rate": 58.1,
+          "win_rate": 58.5,
           "history": [
             {
               "match_id": 386442616,
@@ -24693,6 +24819,20 @@
               "map": "Arena",
               "won": true,
               "elo_after": 997.1
+            },
+            {
+              "match_id": 527117686,
+              "date": "2026-12-11T21:32:00+00:00",
+              "map": "Arena",
+              "won": true,
+              "elo_after": 1014.5
+            },
+            {
+              "match_id": 527141226,
+              "date": "2026-12-11T23:28:00+00:00",
+              "map": "Fortress",
+              "won": true,
+              "elo_after": 1028.8
             }
           ]
         },
@@ -24715,14 +24855,14 @@
       }
     },
     "open": {
-      "total_matches": 200,
+      "total_matches": 201,
       "players": {
         "wabbit": {
-          "current_elo": 1012.9,
-          "matches_played": 149,
+          "current_elo": 997.3,
+          "matches_played": 150,
           "wins": 73,
-          "losses": 76,
-          "win_rate": 49.0,
+          "losses": 77,
+          "win_rate": 48.7,
           "history": [
             {
               "match_id": 284916944,
@@ -25766,15 +25906,22 @@
               "map": "Four Lakes",
               "won": true,
               "elo_after": 1012.9
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": false,
+              "elo_after": 997.3
             }
           ]
         },
         "SauronSlayer": {
-          "current_elo": 1013.0,
-          "matches_played": 127,
-          "wins": 60,
+          "current_elo": 1029.3,
+          "matches_played": 128,
+          "wins": 61,
           "losses": 67,
-          "win_rate": 47.2,
+          "win_rate": 47.7,
           "history": [
             {
               "match_id": 288249701,
@@ -26664,6 +26811,13 @@
               "map": "Four Lakes",
               "won": true,
               "elo_after": 1013.0
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": true,
+              "elo_after": 1029.3
             }
           ]
         },
@@ -27552,11 +27706,11 @@
           ]
         },
         "l.inc": {
-          "current_elo": 928.7,
-          "matches_played": 111,
+          "current_elo": 916.9,
+          "matches_played": 112,
           "wins": 55,
-          "losses": 56,
-          "win_rate": 49.5,
+          "losses": 57,
+          "win_rate": 49.1,
           "history": [
             {
               "match_id": 286682967,
@@ -28334,15 +28488,22 @@
               "map": "Four Lakes",
               "won": false,
               "elo_after": 928.7
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": false,
+              "elo_after": 916.9
             }
           ]
         },
         "toXic": {
-          "current_elo": 1113.3,
-          "matches_played": 100,
+          "current_elo": 1093.2,
+          "matches_played": 101,
           "wins": 61,
-          "losses": 39,
-          "win_rate": 61.0,
+          "losses": 40,
+          "win_rate": 60.4,
           "history": [
             {
               "match_id": 291291052,
@@ -29043,13 +29204,20 @@
               "map": "Four Lakes",
               "won": false,
               "elo_after": 1113.3
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": false,
+              "elo_after": 1093.2
             }
           ]
         },
         "Strength & Honour": {
-          "current_elo": 1033.4,
-          "matches_played": 2,
-          "wins": 2,
+          "current_elo": 1048.8,
+          "matches_played": 3,
+          "wins": 3,
           "losses": 0,
           "win_rate": 100.0,
           "history": [
@@ -29066,6 +29234,13 @@
               "map": "Four Lakes",
               "won": true,
               "elo_after": 1033.4
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": true,
+              "elo_after": 1048.8
             }
           ]
         },
@@ -29884,11 +30059,11 @@
           ]
         },
         "NaKiyaKar": {
-          "current_elo": 1020.5,
-          "matches_played": 90,
-          "wins": 48,
+          "current_elo": 1036.4,
+          "matches_played": 91,
+          "wins": 49,
           "losses": 42,
-          "win_rate": 53.3,
+          "win_rate": 53.8,
           "history": [
             {
               "match_id": 291328113,
@@ -30519,6 +30694,13 @@
               "map": "Haboob",
               "won": false,
               "elo_after": 1020.5
+            },
+            {
+              "match_id": 527154861,
+              "date": "2026-12-12T00:54:00+00:00",
+              "map": "Kilimanjaro",
+              "won": true,
+              "elo_after": 1036.4
             }
           ]
         },
@@ -30576,10 +30758,11 @@
     "Team Glaciers": 1,
     "Rf6 V0 Custom": 2,
     "Shipwreck": 1,
-    "Glade": 9,
+    "Glade": 10,
     "Rivers": 2,
     "Ecl_Team_Acropolis Custom": 1,
     "Ecl_Acropolis Custom": 1,
-    "Tl Migration Custom": 1
+    "Tl Migration Custom": 1,
+    "Crownwood": 1
   }
 }

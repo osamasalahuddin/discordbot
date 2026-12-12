@@ -36,10 +36,10 @@
     "notes": "Elo computed only across unranked (ladder=0) matches where 2+ of the tracked players appear on opposing teams. Each player's expected score is computed against the average current Elo of the human opponents on the other side(s). Untracked humans (randoms, or a tracked player before their tracked_since date) are rated as 1000 and take their own share of each match, which leaves the tracked pool (scrape_meta.elo_taken_by_untracked_humans); AI players are not rated. Each player counts as tracked only from their tracked_since date. This filtering (short-game and pre-start-date exclusion) only affects which matches feed the Elo calculation here \u2014 the underlying scraped datasets in unranked_raw/ are never modified. Any match under 15 minutes is excluded from the Elo calculation regardless of whether an AI was present, since it's too short to be a conclusive result. For longer matches with an AI player, the site's recorded win/loss is NOT trusted: because an AI can never resign, a game where the AI's human team-mates all quit first is still recorded as a win for the AI's team. Where schema-2 resign data exists the result is recomputed - the team whose human players have ALL resigned, earliest, is the loser. 'All' rather than 'any', because in a team game one player often quits while their team-mates fight on and legitimately win. AI matches without resign data keep the recorded result (they can't be checked). See scrape_meta.ai_results_corrected."
   },
   "scrape_meta": {
-    "generated_at": "2026-12-05T22:30:07.556507+00:00",
-    "total_unique_unranked_matches_scanned": 1534,
-    "qualifying_matches_used": 1205,
-    "excluded_no_opposition": 204,
+    "generated_at": "2026-12-12T01:39:49.806556+00:00",
+    "total_unique_unranked_matches_scanned": 1541,
+    "qualifying_matches_used": 1211,
+    "excluded_no_opposition": 205,
     "excluded_short_game": 90,
     "excluded_short_game_match_ids": [
       295543021,
@@ -223,11 +223,11 @@
       "user_path": "/user/12047120/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 945.1,
-      "matches_played": 761,
-      "wins": 318,
-      "losses": 443,
-      "win_rate": 41.8,
+      "current_elo": 1010.0,
+      "matches_played": 767,
+      "wins": 323,
+      "losses": 444,
+      "win_rate": 42.1,
       "history": [
         {
           "match_id": 282211887,
@@ -10882,6 +10882,90 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": -0.14
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 945.1,
+          "elo_after": 965.5,
+          "delta": 20.4,
+          "opponent_avg_elo": 1044.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 965.5,
+          "elo_after": 983.8,
+          "delta": 18.2,
+          "opponent_avg_elo": 1015.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": true,
+          "elo_before": 983.8,
+          "elo_after": 1000.2,
+          "delta": 16.4,
+          "opponent_avg_elo": 992.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.04
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": true,
+          "elo_before": 1000.2,
+          "elo_after": 1015.1,
+          "delta": 15.0,
+          "opponent_avg_elo": 979.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.05
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": true,
+          "elo_before": 1015.1,
+          "elo_after": 1029.1,
+          "delta": 13.9,
+          "opponent_avg_elo": 973.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.15
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": false,
+          "elo_before": 1029.1,
+          "elo_after": 1010.0,
+          "delta": -19.1,
+          "opponent_avg_elo": 960.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
         }
       ]
     },
@@ -10889,11 +10973,11 @@
       "user_path": "/user/12676944/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 976.9,
-      "matches_played": 902,
-      "wins": 475,
-      "losses": 427,
-      "win_rate": 52.7,
+      "current_elo": 965.0,
+      "matches_played": 908,
+      "wins": 477,
+      "losses": 431,
+      "win_rate": 52.5,
       "history": [
         {
           "match_id": 288249701,
@@ -23522,6 +23606,90 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": -0.14
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 976.9,
+          "elo_after": 995.9,
+          "delta": 19.0,
+          "opponent_avg_elo": 1044.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 995.9,
+          "elo_after": 981.8,
+          "delta": -14.1,
+          "opponent_avg_elo": 1037.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": false,
+          "elo_before": 981.8,
+          "elo_after": 968.7,
+          "delta": -13.1,
+          "opponent_avg_elo": 1046.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": false,
+          "elo_before": 968.7,
+          "elo_after": 956.8,
+          "delta": -11.9,
+          "opponent_avg_elo": 1059.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": false,
+          "elo_before": 956.8,
+          "elo_after": 944.5,
+          "delta": -12.4,
+          "opponent_avg_elo": 1037.3,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": true,
+          "elo_before": 944.5,
+          "elo_after": 965.0,
+          "delta": 20.6,
+          "opponent_avg_elo": 1050.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.18
         }
       ]
     },
@@ -23529,11 +23697,11 @@
       "user_path": "/user/12667372/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1045.5,
-      "matches_played": 905,
-      "wins": 437,
-      "losses": 468,
-      "win_rate": 48.3,
+      "current_elo": 1068.0,
+      "matches_played": 909,
+      "wins": 440,
+      "losses": 469,
+      "win_rate": 48.4,
       "history": [
         {
           "match_id": 286635128,
@@ -36204,6 +36372,62 @@
           "performance_method": null,
           "actual_score": 0.0,
           "balance_adj": null
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1045.5,
+          "elo_after": 1026.4,
+          "delta": -19.1,
+          "opponent_avg_elo": 977.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1026.4,
+          "elo_after": 1041.8,
+          "delta": 15.4,
+          "opponent_avg_elo": 1015.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": true,
+          "elo_before": 1041.8,
+          "elo_after": 1055.5,
+          "delta": 13.7,
+          "opponent_avg_elo": 992.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.04
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": true,
+          "elo_before": 1055.5,
+          "elo_after": 1068.0,
+          "delta": 12.5,
+          "opponent_avg_elo": 979.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.05
         }
       ]
     },
@@ -36211,11 +36435,11 @@
       "user_path": "/user/12080589/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 970.9,
-      "matches_played": 864,
-      "wins": 410,
-      "losses": 454,
-      "win_rate": 47.5,
+      "current_elo": 947.8,
+      "matches_played": 868,
+      "wins": 411,
+      "losses": 457,
+      "win_rate": 47.4,
       "history": [
         {
           "match_id": 282211887,
@@ -48312,6 +48536,62 @@
           "performance_method": null,
           "actual_score": 0.0,
           "balance_adj": null
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": false,
+          "elo_before": 970.9,
+          "elo_after": 958.4,
+          "delta": -12.6,
+          "opponent_avg_elo": 1046.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": false,
+          "elo_before": 958.4,
+          "elo_after": 946.9,
+          "delta": -11.5,
+          "opponent_avg_elo": 1059.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": true,
+          "elo_before": 946.9,
+          "elo_after": 964.0,
+          "delta": 17.1,
+          "opponent_avg_elo": 973.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.15
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": false,
+          "elo_before": 964.0,
+          "elo_after": 947.8,
+          "delta": -16.2,
+          "opponent_avg_elo": 960.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
         }
       ]
     },
@@ -48319,11 +48599,11 @@
       "user_path": "/user/12499000/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1119.5,
-      "matches_played": 738,
-      "wins": 452,
-      "losses": 286,
-      "win_rate": 61.2,
+      "current_elo": 1133.9,
+      "matches_played": 743,
+      "wins": 456,
+      "losses": 287,
+      "win_rate": 61.4,
       "history": [
         {
           "match_id": 282211887,
@@ -58656,6 +58936,76 @@
           "performance_method": null,
           "actual_score": 0.0,
           "balance_adj": null
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1119.5,
+          "elo_after": 1130.8,
+          "delta": 11.3,
+          "opponent_avg_elo": 1015.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": true,
+          "elo_before": 1130.8,
+          "elo_after": 1140.7,
+          "delta": 9.9,
+          "opponent_avg_elo": 992.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.04
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": true,
+          "elo_before": 1140.7,
+          "elo_after": 1149.7,
+          "delta": 9.0,
+          "opponent_avg_elo": 979.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.05
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": true,
+          "elo_before": 1149.7,
+          "elo_after": 1158.1,
+          "delta": 8.4,
+          "opponent_avg_elo": 973.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.15
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": false,
+          "elo_before": 1158.1,
+          "elo_after": 1133.9,
+          "delta": -24.2,
+          "opponent_avg_elo": 960.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
         }
       ]
     },
@@ -58663,11 +59013,11 @@
       "user_path": "/user/4607974/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1096.4,
-      "matches_played": 141,
-      "wins": 84,
-      "losses": 57,
-      "win_rate": 59.6,
+      "current_elo": 1028.0,
+      "matches_played": 147,
+      "wins": 85,
+      "losses": 62,
+      "win_rate": 57.8,
       "history": [
         {
           "match_id": 476343869,
@@ -60642,6 +60992,90 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": null
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1096.4,
+          "elo_after": 1075.2,
+          "delta": -21.3,
+          "opponent_avg_elo": 977.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1075.2,
+          "elo_after": 1057.4,
+          "delta": -17.7,
+          "opponent_avg_elo": 1037.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": false,
+          "elo_before": 1057.4,
+          "elo_after": 1040.9,
+          "delta": -16.5,
+          "opponent_avg_elo": 1046.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": false,
+          "elo_before": 1040.9,
+          "elo_after": 1025.8,
+          "delta": -15.1,
+          "opponent_avg_elo": 1059.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": false,
+          "elo_before": 1025.8,
+          "elo_after": 1010.3,
+          "delta": -15.5,
+          "opponent_avg_elo": 1037.3,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": true,
+          "elo_before": 1010.3,
+          "elo_after": 1028.0,
+          "delta": 17.7,
+          "opponent_avg_elo": 1050.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.18
         }
       ]
     },
@@ -68627,11 +69061,11 @@
       "user_path": "/user/12693189/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 990.8,
-      "matches_played": 531,
-      "wins": 271,
-      "losses": 260,
-      "win_rate": 51.0,
+      "current_elo": 947.6,
+      "matches_played": 537,
+      "wins": 272,
+      "losses": 265,
+      "win_rate": 50.7,
       "history": [
         {
           "match_id": 291086103,
@@ -76066,6 +76500,90 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": -0.14
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 990.8,
+          "elo_after": 974.2,
+          "delta": -16.6,
+          "opponent_avg_elo": 977.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527126698,
+          "date": "2026-12-11T22:12:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 974.2,
+          "elo_after": 961.1,
+          "delta": -13.1,
+          "opponent_avg_elo": 1037.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": false,
+          "elo_before": 961.1,
+          "elo_after": 948.9,
+          "delta": -12.1,
+          "opponent_avg_elo": 1046.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": false,
+          "elo_before": 948.9,
+          "elo_after": 937.9,
+          "delta": -11.1,
+          "opponent_avg_elo": 1059.9,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527145886,
+          "date": "2026-12-11T23:59:00+00:00",
+          "map": "Crownwood",
+          "won": false,
+          "elo_before": 937.9,
+          "elo_after": 926.3,
+          "delta": -11.5,
+          "opponent_avg_elo": 1037.3,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 527154861,
+          "date": "2026-12-12T00:54:00+00:00",
+          "map": "Kilimanjaro",
+          "won": true,
+          "elo_before": 926.3,
+          "elo_after": 947.6,
+          "delta": 21.3,
+          "opponent_avg_elo": 1050.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.18
         }
       ]
     },
@@ -76073,11 +76591,11 @@
       "user_path": "/user/12805097/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1011.6,
-      "matches_played": 207,
-      "wins": 122,
+      "current_elo": 1056.4,
+      "matches_played": 210,
+      "wins": 125,
       "losses": 85,
-      "win_rate": 58.9,
+      "win_rate": 59.5,
       "history": [
         {
           "match_id": 386442616,
@@ -78976,6 +79494,48 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": -0.08
+        },
+        {
+          "match_id": 527117686,
+          "date": "2026-12-11T21:32:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1011.6,
+          "elo_after": 1029.1,
+          "delta": 17.5,
+          "opponent_avg_elo": 1044.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
+        },
+        {
+          "match_id": 527133809,
+          "date": "2026-12-11T22:48:00+00:00",
+          "map": "Glade",
+          "won": true,
+          "elo_before": 1029.1,
+          "elo_after": 1043.4,
+          "delta": 14.3,
+          "opponent_avg_elo": 992.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.04
+        },
+        {
+          "match_id": 527141226,
+          "date": "2026-12-11T23:28:00+00:00",
+          "map": "Fortress",
+          "won": true,
+          "elo_before": 1043.4,
+          "elo_after": 1056.4,
+          "delta": 13.0,
+          "opponent_avg_elo": 979.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.05
         }
       ]
     },
@@ -143559,6 +144119,400 @@
               "name": "Strength & Honour",
               "user_path": "/user/4607974/",
               "civ": "lithuanians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527117686,
+      "date": "2026-12-11T21:32:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 3368,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "japanese",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "neXus",
+              "user_path": "/user/12805097/",
+              "civ": "berbers",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "britons",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "sicilians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "magyars",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "hindustanis",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527126698,
+      "date": "2026-12-11T22:12:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 3089,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "malians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "huns",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "gurjaras",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "aztecs",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "spanish",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "toXic",
+              "user_path": "/user/12499000/",
+              "civ": "shu",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527133809,
+      "date": "2026-12-11T22:48:00+00:00",
+      "map": "Glade",
+      "duration_seconds": 3466,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "neXus",
+              "user_path": "/user/12805097/",
+              "civ": "khmer",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "teutons",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "malians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "toXic",
+              "user_path": "/user/12499000/",
+              "civ": "celts",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "danes",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "lithuanians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "persians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "burgundians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527141226,
+      "date": "2026-12-11T23:28:00+00:00",
+      "map": "Fortress",
+      "duration_seconds": 2326,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "neXus",
+              "user_path": "/user/12805097/",
+              "civ": "ethiopians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "malay",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "jurchens",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "toXic",
+              "user_path": "/user/12499000/",
+              "civ": "khitans",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "armenians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "vikings",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "italians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "saracens",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527145886,
+      "date": "2026-12-11T23:59:00+00:00",
+      "map": "Crownwood",
+      "duration_seconds": 4612,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "teutons",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "berbers",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "turks",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "burmese",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "vikings",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "toXic",
+              "user_path": "/user/12499000/",
+              "civ": "tatars",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 527154861,
+      "date": "2026-12-12T00:54:00+00:00",
+      "map": "Kilimanjaro",
+      "duration_seconds": 3956,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "SauronSlayer",
+              "user_path": "/user/12676944/",
+              "civ": "turks",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "Strength & Honour",
+              "user_path": "/user/4607974/",
+              "civ": "aztecs",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "NaKiyaKar",
+              "user_path": "/user/12693189/",
+              "civ": "ethiopians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "tatars",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "incas",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "toXic",
+              "user_path": "/user/12499000/",
+              "civ": "shu",
               "is_ai": false,
               "tracked": true
             }
