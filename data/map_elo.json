@@ -6887,14 +6887,14 @@
     }
   },
   "Arena": {
-    "total_matches": 438,
+    "total_matches": 440,
     "players": {
       "wabbit": {
-        "current_elo": 954.1,
-        "matches_played": 232,
+        "current_elo": 924.4,
+        "matches_played": 234,
         "wins": 102,
-        "losses": 130,
-        "win_rate": 44.0,
+        "losses": 132,
+        "win_rate": 43.6,
         "history": [
           {
             "match_id": 290033617,
@@ -8287,15 +8287,27 @@
             "date": "2026-12-11T22:12:00+00:00",
             "won": true,
             "elo_after": 954.1
+          },
+          {
+            "match_id": 527378220,
+            "date": "2026-12-12T21:52:00+00:00",
+            "won": false,
+            "elo_after": 939.2
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": false,
+            "elo_after": 924.4
           }
         ]
       },
       "SauronSlayer": {
-        "current_elo": 949.1,
-        "matches_played": 354,
-        "wins": 168,
+        "current_elo": 985.2,
+        "matches_played": 356,
+        "wins": 170,
         "losses": 186,
-        "win_rate": 47.5,
+        "win_rate": 47.8,
         "history": [
           {
             "match_id": 290033617,
@@ -10420,14 +10432,26 @@
             "date": "2026-12-11T22:12:00+00:00",
             "won": false,
             "elo_after": 949.1
+          },
+          {
+            "match_id": 527378220,
+            "date": "2026-12-12T21:52:00+00:00",
+            "won": true,
+            "elo_after": 966.8
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": true,
+            "elo_after": 985.2
           }
         ]
       },
       "zubair": {
-        "current_elo": 1015.4,
-        "matches_played": 346,
-        "wins": 148,
-        "losses": 198,
+        "current_elo": 1014.6,
+        "matches_played": 348,
+        "wins": 149,
+        "losses": 199,
         "win_rate": 42.8,
         "history": [
           {
@@ -12505,6 +12529,18 @@
             "date": "2026-12-11T22:12:00+00:00",
             "won": true,
             "elo_after": 1015.4
+          },
+          {
+            "match_id": 527378220,
+            "date": "2026-12-12T21:52:00+00:00",
+            "won": false,
+            "elo_after": 997.6
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": true,
+            "elo_after": 1014.6
           }
         ]
       },
@@ -14534,11 +14570,11 @@
         ]
       },
       "toXic": {
-        "current_elo": 1104.1,
-        "matches_played": 316,
+        "current_elo": 1082.0,
+        "matches_played": 317,
         "wins": 207,
-        "losses": 109,
-        "win_rate": 65.5,
+        "losses": 110,
+        "win_rate": 65.3,
         "history": [
           {
             "match_id": 295558013,
@@ -16435,6 +16471,12 @@
             "date": "2026-12-11T22:12:00+00:00",
             "won": true,
             "elo_after": 1104.1
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": false,
+            "elo_after": 1082.0
           }
         ]
       },
@@ -18119,11 +18161,11 @@
         ]
       },
       "NaKiyaKar": {
-        "current_elo": 930.9,
-        "matches_played": 186,
-        "wins": 80,
+        "current_elo": 950.9,
+        "matches_played": 187,
+        "wins": 81,
         "losses": 106,
-        "win_rate": 43.0,
+        "win_rate": 43.3,
         "history": [
           {
             "match_id": 295558013,
@@ -19240,15 +19282,21 @@
             "date": "2026-12-11T22:12:00+00:00",
             "won": false,
             "elo_after": 930.9
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": true,
+            "elo_after": 950.9
           }
         ]
       },
       "neXus": {
-        "current_elo": 1005.9,
-        "matches_played": 153,
-        "wins": 91,
-        "losses": 62,
-        "win_rate": 59.5,
+        "current_elo": 1002.3,
+        "matches_played": 155,
+        "wins": 92,
+        "losses": 63,
+        "win_rate": 59.4,
         "history": [
           {
             "match_id": 389702425,
@@ -20167,6 +20215,18 @@
             "date": "2026-12-11T21:32:00+00:00",
             "won": true,
             "elo_after": 1005.9
+          },
+          {
+            "match_id": 527378220,
+            "date": "2026-12-12T21:52:00+00:00",
+            "won": true,
+            "elo_after": 1020.9
+          },
+          {
+            "match_id": 527384364,
+            "date": "2026-12-12T22:23:00+00:00",
+            "won": false,
+            "elo_after": 1002.3
           }
         ]
       },
@@ -22492,14 +22552,14 @@
     }
   },
   "Aftermath": {
-    "total_matches": 8,
+    "total_matches": 9,
     "players": {
       "wabbit": {
-        "current_elo": 1017.3,
-        "matches_played": 6,
-        "wins": 3,
+        "current_elo": 1031.5,
+        "matches_played": 7,
+        "wins": 4,
         "losses": 3,
-        "win_rate": 50.0,
+        "win_rate": 57.1,
         "history": [
           {
             "match_id": 290048464,
@@ -22536,14 +22596,20 @@
             "date": "2025-02-16T23:32:00+00:00",
             "won": false,
             "elo_after": 1017.3
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": true,
+            "elo_after": 1031.5
           }
         ]
       },
       "SauronSlayer": {
-        "current_elo": 913.5,
-        "matches_played": 6,
+        "current_elo": 901.4,
+        "matches_played": 7,
         "wins": 0,
-        "losses": 6,
+        "losses": 7,
         "win_rate": 0.0,
         "history": [
           {
@@ -22581,15 +22647,21 @@
             "date": "2025-01-25T00:54:00+00:00",
             "won": false,
             "elo_after": 913.5
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": false,
+            "elo_after": 901.4
           }
         ]
       },
       "zubair": {
-        "current_elo": 988.1,
-        "matches_played": 7,
+        "current_elo": 972.6,
+        "matches_played": 8,
         "wins": 3,
-        "losses": 4,
-        "win_rate": 42.9,
+        "losses": 5,
+        "win_rate": 37.5,
         "history": [
           {
             "match_id": 290048464,
@@ -22632,15 +22704,21 @@
             "date": "2025-01-25T00:54:00+00:00",
             "won": true,
             "elo_after": 988.1
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": false,
+            "elo_after": 972.6
           }
         ]
       },
       "l.inc": {
-        "current_elo": 982.9,
-        "matches_played": 5,
-        "wins": 2,
+        "current_elo": 998.6,
+        "matches_played": 6,
+        "wins": 3,
         "losses": 3,
-        "win_rate": 40.0,
+        "win_rate": 50.0,
         "history": [
           {
             "match_id": 295774798,
@@ -22671,15 +22749,21 @@
             "date": "2025-01-25T00:54:00+00:00",
             "won": false,
             "elo_after": 982.9
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": true,
+            "elo_after": 998.6
           }
         ]
       },
       "toXic": {
-        "current_elo": 997.4,
-        "matches_played": 4,
-        "wins": 2,
+        "current_elo": 1012.5,
+        "matches_played": 5,
+        "wins": 3,
         "losses": 2,
-        "win_rate": 50.0,
+        "win_rate": 60.0,
         "history": [
           {
             "match_id": 295774798,
@@ -22704,6 +22788,12 @@
             "date": "2025-01-25T00:54:00+00:00",
             "won": false,
             "elo_after": 997.4
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": true,
+            "elo_after": 1012.5
           }
         ]
       },
@@ -22761,11 +22851,11 @@
         ]
       },
       "NaKiyaKar": {
-        "current_elo": 1028.9,
-        "matches_played": 4,
+        "current_elo": 1011.5,
+        "matches_played": 5,
         "wins": 3,
-        "losses": 1,
-        "win_rate": 75.0,
+        "losses": 2,
+        "win_rate": 60.0,
         "history": [
           {
             "match_id": 295774798,
@@ -22790,6 +22880,12 @@
             "date": "2025-01-25T00:54:00+00:00",
             "won": true,
             "elo_after": 1028.9
+          },
+          {
+            "match_id": 527390388,
+            "date": "2026-12-12T22:52:00+00:00",
+            "won": false,
+            "elo_after": 1011.5
           }
         ]
       },
@@ -41997,6 +42093,260 @@
             "date": "2026-12-11T23:59:00+00:00",
             "won": false,
             "elo_after": 984.0
+          }
+        ]
+      },
+      "neXus": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "Ck": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      }
+    }
+  },
+  "Mountain Dunes": {
+    "total_matches": 1,
+    "players": {
+      "wabbit": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
+          }
+        ]
+      },
+      "SauronSlayer": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "zubair": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "l.inc": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
+          }
+        ]
+      },
+      "toXic": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
+          }
+        ]
+      },
+      "Strength & Honour": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "cheetah001": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "NaKiyaKar": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527396045,
+            "date": "2026-12-12T23:22:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "neXus": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "Ck": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      }
+    }
+  },
+  "Mountain Ridge": {
+    "total_matches": 1,
+    "players": {
+      "wabbit": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
+          }
+        ]
+      },
+      "SauronSlayer": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
+          }
+        ]
+      },
+      "zubair": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "l.inc": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "toXic": {
+        "current_elo": 984.0,
+        "matches_played": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": false,
+            "elo_after": 984.0
+          }
+        ]
+      },
+      "Strength & Honour": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "cheetah001": {
+        "current_elo": 1000,
+        "matches_played": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate": 0.0,
+        "history": []
+      },
+      "NaKiyaKar": {
+        "current_elo": 1016.0,
+        "matches_played": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "history": [
+          {
+            "match_id": 527400250,
+            "date": "2026-12-12T23:46:00+00:00",
+            "won": true,
+            "elo_after": 1016.0
           }
         ]
       },
