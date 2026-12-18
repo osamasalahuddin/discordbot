@@ -10727,6 +10727,488 @@
         }
       ],
       "ladder": "unranked"
+    },
+    {
+      "match_id": 527406463,
+      "map": "Arena",
+      "duration": "99m 09s",
+      "exact_time": "Dec. 13, 2026, 12:24 a.m.",
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/12676944/",
+              "name": "SauronSlayer",
+              "rating": 1241,
+              "rating_change": 17,
+              "civ": "bulgarians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12047120/",
+              "name": "wabbit",
+              "rating": 1251,
+              "rating_change": 17,
+              "civ": "turks",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12693189/",
+              "name": "NaKiyaKar",
+              "rating": 1135,
+              "rating_change": 20,
+              "civ": "mapuche",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/12667372/",
+              "name": "zubair",
+              "rating": 1196,
+              "rating_change": -16,
+              "civ": "gurjaras",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12080589/",
+              "name": "l.inc",
+              "rating": 1152,
+              "rating_change": -15,
+              "civ": "teutons",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/12499000/",
+              "name": "toXic",
+              "rating": 1407,
+              "rating_change": -23,
+              "civ": "dravidians",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 527830245,
+      "map": "Arena",
+      "duration": "07m 43s",
+      "exact_time": "Dec. 14, 2026, 8:37 p.m.",
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/1218565/",
+              "name": "SteepBull538300",
+              "rating": 1309,
+              "rating_change": -16,
+              "civ": "teutons",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/4113730/",
+              "name": "Hungar0c3l",
+              "rating": 1418,
+              "rating_change": -20,
+              "civ": "magyars",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1364,
+              "rating_change": -18,
+              "civ": "poles",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/5030032/",
+              "name": "ReKa",
+              "rating": 1367,
+              "rating_change": -18,
+              "civ": "khmer",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/8369335/",
+              "name": "ShadoW",
+              "rating": 1315,
+              "rating_change": 18,
+              "civ": "huns",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13019507/",
+              "name": "Stiffe",
+              "rating": 1343,
+              "rating_change": 17,
+              "civ": "mongols",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/7968234/",
+              "name": "HAWK JAMOKA5956",
+              "rating": 1280,
+              "rating_change": 19,
+              "civ": "vietnamese",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/8213484/",
+              "name": "yusufcan5659",
+              "rating": 1324,
+              "rating_change": 18,
+              "civ": "britons",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 527840273,
+      "map": "Arena",
+      "duration": "44m 18s",
+      "exact_time": "Dec. 14, 2026, 9:22 p.m.",
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/3035345/",
+              "name": "barbelltime",
+              "rating": 1355,
+              "rating_change": 20,
+              "civ": "bohemians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2891445/",
+              "name": "faelgadban95",
+              "rating": 1367,
+              "rating_change": 19,
+              "civ": "burgundians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1337,
+              "rating_change": 20,
+              "civ": "magyars",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/11153529/",
+              "name": "Dont_killme",
+              "rating": 1310,
+              "rating_change": 21,
+              "civ": "vikings",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/2383598/",
+              "name": "VertPistache",
+              "rating": 1638,
+              "rating_change": -26,
+              "civ": "slavs",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/5030032/",
+              "name": "ReKa",
+              "rating": 1343,
+              "rating_change": -17,
+              "civ": "khmer",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/604330/",
+              "name": "La_Gloire",
+              "rating": 1354,
+              "rating_change": -18,
+              "civ": "bengalis",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2425047/",
+              "name": "Blackbart",
+              "rating": 1393,
+              "rating_change": -19,
+              "civ": "cumans",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 527846094,
+      "map": "Arena",
+      "duration": "46m 38s",
+      "exact_time": "Dec. 14, 2026, 9:53 p.m.",
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/3035345/",
+              "name": "barbelltime",
+              "rating": 1375,
+              "rating_change": 15,
+              "civ": "bohemians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2891445/",
+              "name": "faelgadban95",
+              "rating": 1386,
+              "rating_change": 15,
+              "civ": "franks",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1357,
+              "rating_change": 15,
+              "civ": "poles",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13137173/",
+              "name": ">:3",
+              "rating": 1424,
+              "rating_change": 13,
+              "civ": "sicilians",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/4113730/",
+              "name": "Hungar0c3l",
+              "rating": 1409,
+              "rating_change": -16,
+              "civ": "khitans",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/5140527/",
+              "name": "mt8611",
+              "rating": 1334,
+              "rating_change": -14,
+              "civ": "italians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/11739602/",
+              "name": "TheLordKuro",
+              "rating": 1315,
+              "rating_change": -13,
+              "civ": "bohemians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/5823014/",
+              "name": "gato",
+              "rating": 1370,
+              "rating_change": -15,
+              "civ": "burgundians",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 527851896,
+      "map": "Arena",
+      "duration": "54m 54s",
+      "exact_time": "Dec. 14, 2026, 10:27 p.m.",
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/3035345/",
+              "name": "barbelltime",
+              "rating": 1390,
+              "rating_change": -21,
+              "civ": "celts",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2891445/",
+              "name": "faelgadban95",
+              "rating": 1401,
+              "rating_change": -21,
+              "civ": "wei",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1372,
+              "rating_change": -20,
+              "civ": "berbers",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/920680/",
+              "name": "now we have the Salad",
+              "rating": 1436,
+              "rating_change": -22,
+              "civ": "mayans",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/5140527/",
+              "name": "mt8611",
+              "rating": 1320,
+              "rating_change": 20,
+              "civ": "ethiopians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/9627817/",
+              "name": "Sagito",
+              "rating": 1254,
+              "rating_change": 22,
+              "civ": "poles",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/275416/",
+              "name": "Voot23",
+              "rating": 1318,
+              "rating_change": 20,
+              "civ": "turks",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2643127/",
+              "name": "Hanni-Ba'al",
+              "rating": 1262,
+              "rating_change": 22,
+              "civ": "magyars",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
+    },
+    {
+      "match_id": 527858262,
+      "map": "Arena",
+      "duration": "49m 16s",
+      "exact_time": "Dec. 14, 2026, 11:05 p.m.",
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "user_path": "/user/3035345/",
+              "name": "barbelltime",
+              "rating": 1369,
+              "rating_change": -19,
+              "civ": "bohemians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/2891445/",
+              "name": "faelgadban95",
+              "rating": 1380,
+              "rating_change": -19,
+              "civ": "celts",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/920680/",
+              "name": "now we have the Salad",
+              "rating": 1414,
+              "rating_change": -20,
+              "civ": "persians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/13194886/",
+              "name": "ck",
+              "rating": 1352,
+              "rating_change": -19,
+              "civ": "britons",
+              "is_ai": false
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "user_path": "/user/20711/",
+              "name": "bobbyt88",
+              "rating": 1375,
+              "rating_change": 17,
+              "civ": "koreans",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/5140527/",
+              "name": "mt8611",
+              "rating": 1340,
+              "rating_change": 18,
+              "civ": "ethiopians",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/983938/",
+              "name": "Barbarossa",
+              "rating": 1245,
+              "rating_change": 21,
+              "civ": "byzantines",
+              "is_ai": false
+            },
+            {
+              "user_path": "/user/3792531/",
+              "name": "Ripened",
+              "rating": 1252,
+              "rating_change": 21,
+              "civ": "spanish",
+              "is_ai": false
+            }
+          ]
+        }
+      ],
+      "ladder": "unranked"
     }
   ]
 }
