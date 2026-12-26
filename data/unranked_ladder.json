@@ -36,10 +36,10 @@
     "notes": "Elo computed only across unranked (ladder=0) matches where 2+ of the tracked players appear on opposing teams. Each player's expected score is computed against the average current Elo of the human opponents on the other side(s). Untracked humans (randoms, or a tracked player before their tracked_since date) are rated as 1000 and take their own share of each match, which leaves the tracked pool (scrape_meta.elo_taken_by_untracked_humans); AI players are not rated. Each player counts as tracked only from their tracked_since date. This filtering (short-game and pre-start-date exclusion) only affects which matches feed the Elo calculation here \u2014 the underlying scraped datasets in unranked_raw/ are never modified. Any match under 15 minutes is excluded from the Elo calculation regardless of whether an AI was present, since it's too short to be a conclusive result. For longer matches with an AI player, the site's recorded win/loss is NOT trusted: because an AI can never resign, a game where the AI's human team-mates all quit first is still recorded as a win for the AI's team. Where schema-2 resign data exists the result is recomputed - the team whose human players have ALL resigned, earliest, is the loser. 'All' rather than 'any', because in a team game one player often quits while their team-mates fight on and legitimately win. AI matches without resign data keep the recorded result (they can't be checked). See scrape_meta.ai_results_corrected."
   },
   "scrape_meta": {
-    "generated_at": "2026-12-18T21:28:28.631946+00:00",
-    "total_unique_unranked_matches_scanned": 1552,
-    "qualifying_matches_used": 1217,
-    "excluded_no_opposition": 210,
+    "generated_at": "2026-12-26T02:15:17.602598+00:00",
+    "total_unique_unranked_matches_scanned": 1559,
+    "qualifying_matches_used": 1222,
+    "excluded_no_opposition": 212,
     "excluded_short_game": 90,
     "excluded_short_game_match_ids": [
       295543021,
@@ -223,11 +223,11 @@
       "user_path": "/user/12047120/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1045.2,
-      "matches_played": 773,
-      "wins": 327,
-      "losses": 446,
-      "win_rate": 42.3,
+      "current_elo": 1048.3,
+      "matches_played": 778,
+      "wins": 330,
+      "losses": 448,
+      "win_rate": 42.4,
       "history": [
         {
           "match_id": 282211887,
@@ -11050,6 +11050,76 @@
           "performance_method": null,
           "actual_score": 1.0,
           "balance_adj": -0.05
+        },
+        {
+          "match_id": 530236710,
+          "date": "2026-12-25T22:20:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1045.2,
+          "elo_after": 1060.3,
+          "delta": 15.0,
+          "opponent_avg_elo": 1023.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": 0.01
+        },
+        {
+          "match_id": 530243592,
+          "date": "2026-12-25T22:55:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1060.3,
+          "elo_after": 1041.0,
+          "delta": -19.2,
+          "opponent_avg_elo": 989.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530255692,
+          "date": "2026-12-26T00:01:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1041.0,
+          "elo_after": 1055.5,
+          "delta": 14.4,
+          "opponent_avg_elo": 1006.7,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": 0.0
+        },
+        {
+          "match_id": 530261491,
+          "date": "2026-12-26T00:32:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 1055.5,
+          "elo_after": 1068.5,
+          "delta": 13.0,
+          "opponent_avg_elo": 990.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.01
+        },
+        {
+          "match_id": 530268898,
+          "date": "2026-12-26T01:16:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1068.5,
+          "elo_after": 1048.3,
+          "delta": -20.2,
+          "opponent_avg_elo": 975.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
         }
       ]
     },
@@ -23865,10 +23935,10 @@
       "user_path": "/user/12667372/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 995.5,
-      "matches_played": 915,
-      "wins": 441,
-      "losses": 474,
+      "current_elo": 985.9,
+      "matches_played": 920,
+      "wins": 443,
+      "losses": 477,
       "win_rate": 48.2,
       "history": [
         {
@@ -36680,6 +36750,76 @@
           "performance_method": null,
           "actual_score": 0.0,
           "balance_adj": null
+        },
+        {
+          "match_id": 530236710,
+          "date": "2026-12-25T22:20:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 995.5,
+          "elo_after": 979.7,
+          "delta": -15.8,
+          "opponent_avg_elo": 999.1,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530243592,
+          "date": "2026-12-25T22:55:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 979.7,
+          "elo_after": 997.4,
+          "delta": 17.7,
+          "opponent_avg_elo": 1016.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.02
+        },
+        {
+          "match_id": 530255692,
+          "date": "2026-12-26T00:01:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 997.4,
+          "elo_after": 981.4,
+          "delta": -15.9,
+          "opponent_avg_elo": 999.0,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530261491,
+          "date": "2026-12-26T00:32:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 981.4,
+          "elo_after": 967.0,
+          "delta": -14.4,
+          "opponent_avg_elo": 1015.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530268898,
+          "date": "2026-12-26T01:16:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 967.0,
+          "elo_after": 985.9,
+          "delta": 18.9,
+          "opponent_avg_elo": 1030.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
         }
       ]
     },
@@ -36687,10 +36827,10 @@
       "user_path": "/user/12080589/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 953.0,
-      "matches_played": 872,
-      "wins": 413,
-      "losses": 459,
+      "current_elo": 975.2,
+      "matches_played": 877,
+      "wins": 416,
+      "losses": 461,
       "win_rate": 47.4,
       "history": [
         {
@@ -48896,6 +49036,76 @@
           "elo_after": 953.0,
           "delta": -14.7,
           "opponent_avg_elo": 995.3,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530236710,
+          "date": "2026-12-25T22:20:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 953.0,
+          "elo_after": 972.2,
+          "delta": 19.2,
+          "opponent_avg_elo": 1023.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": 0.01
+        },
+        {
+          "match_id": 530243592,
+          "date": "2026-12-25T22:55:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 972.2,
+          "elo_after": 957.0,
+          "delta": -15.2,
+          "opponent_avg_elo": 989.5,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530255692,
+          "date": "2026-12-26T00:01:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 957.0,
+          "elo_after": 975.3,
+          "delta": 18.3,
+          "opponent_avg_elo": 1006.7,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": 0.0
+        },
+        {
+          "match_id": 530261491,
+          "date": "2026-12-26T00:32:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 975.3,
+          "elo_after": 992.0,
+          "delta": 16.7,
+          "opponent_avg_elo": 990.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.01
+        },
+        {
+          "match_id": 530268898,
+          "date": "2026-12-26T01:16:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 992.0,
+          "elo_after": 975.2,
+          "delta": -16.8,
+          "opponent_avg_elo": 975.5,
           "performance_ratio": null,
           "performance_method": null,
           "actual_score": 0.0,
@@ -61461,11 +61671,11 @@
       "user_path": "/user/11907023/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 999.4,
-      "matches_played": 569,
-      "wins": 258,
-      "losses": 311,
-      "win_rate": 45.3,
+      "current_elo": 1002.2,
+      "matches_played": 573,
+      "wins": 260,
+      "losses": 313,
+      "win_rate": 45.4,
       "history": [
         {
           "match_id": 282211887,
@@ -69432,6 +69642,62 @@
           "performance_method": "v2",
           "actual_score": 0.882,
           "balance_adj": 0.52
+        },
+        {
+          "match_id": 530243592,
+          "date": "2026-12-25T22:55:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 999.4,
+          "elo_after": 1016.1,
+          "delta": 16.8,
+          "opponent_avg_elo": 1016.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.02
+        },
+        {
+          "match_id": 530255692,
+          "date": "2026-12-26T00:01:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1016.1,
+          "elo_after": 999.3,
+          "delta": -16.8,
+          "opponent_avg_elo": 999.0,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530261491,
+          "date": "2026-12-26T00:32:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 999.3,
+          "elo_after": 984.1,
+          "delta": -15.3,
+          "opponent_avg_elo": 1015.4,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530268898,
+          "date": "2026-12-26T01:16:00+00:00",
+          "map": "Arena",
+          "won": true,
+          "elo_before": 984.1,
+          "elo_after": 1002.2,
+          "delta": 18.1,
+          "opponent_avg_elo": 1030.2,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 1.0,
+          "balance_adj": -0.03
         }
       ]
     },
@@ -77039,11 +77305,11 @@
       "user_path": "/user/12805097/",
       "tracked_since": null,
       "starting_elo": 1000,
-      "current_elo": 1052.1,
-      "matches_played": 212,
+      "current_elo": 1033.7,
+      "matches_played": 213,
       "wins": 126,
-      "losses": 86,
-      "win_rate": 59.4,
+      "losses": 87,
+      "win_rate": 59.2,
       "history": [
         {
           "match_id": 386442616,
@@ -80008,6 +80274,20 @@
           "elo_after": 1052.1,
           "delta": -19.5,
           "opponent_avg_elo": 993.8,
+          "performance_ratio": null,
+          "performance_method": null,
+          "actual_score": 0.0,
+          "balance_adj": null
+        },
+        {
+          "match_id": 530236710,
+          "date": "2026-12-25T22:20:00+00:00",
+          "map": "Arena",
+          "won": false,
+          "elo_before": 1052.1,
+          "elo_after": 1033.7,
+          "delta": -18.4,
+          "opponent_avg_elo": 999.1,
           "performance_ratio": null,
           "performance_method": null,
           "actual_score": 0.0,
@@ -145341,6 +145621,241 @@
               "name": "toXic",
               "user_path": "/user/12499000/",
               "civ": "dravidians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 530236710,
+      "date": "2026-12-25T22:20:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 2877,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "neXus",
+              "user_path": "/user/12805097/",
+              "civ": "vietnamese",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "saracens",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "italians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "persians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 530243592,
+      "date": "2026-12-25T22:55:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 4971,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "cheetah001",
+              "user_path": "/user/11907023/",
+              "civ": "mongols",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "magyars",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "slavs",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "teutons",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 530255692,
+      "date": "2026-12-26T00:01:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 2615,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "franks",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "cheetah001",
+              "user_path": "/user/11907023/",
+              "civ": "goths",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "britons",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "burgundians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 530261491,
+      "date": "2026-12-26T00:32:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 4161,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "cheetah001",
+              "user_path": "/user/11907023/",
+              "civ": "georgians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "lithuanians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "malians",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "bulgarians",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": 530268898,
+      "date": "2026-12-26T01:16:00+00:00",
+      "map": "Arena",
+      "duration_seconds": 5290,
+      "had_ai": false,
+      "teams": [
+        {
+          "won": true,
+          "players": [
+            {
+              "name": "cheetah001",
+              "user_path": "/user/11907023/",
+              "civ": "burmese",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "zubair",
+              "user_path": "/user/12667372/",
+              "civ": "gurjaras",
+              "is_ai": false,
+              "tracked": true
+            }
+          ]
+        },
+        {
+          "won": false,
+          "players": [
+            {
+              "name": "wabbit",
+              "user_path": "/user/12047120/",
+              "civ": "mongols",
+              "is_ai": false,
+              "tracked": true
+            },
+            {
+              "name": "l.inc",
+              "user_path": "/user/12080589/",
+              "civ": "malay",
               "is_ai": false,
               "tracked": true
             }

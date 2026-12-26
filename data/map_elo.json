@@ -6887,14 +6887,14 @@
     }
   },
   "Arena": {
-    "total_matches": 441,
+    "total_matches": 446,
     "players": {
       "wabbit": {
-        "current_elo": 944.5,
-        "matches_played": 235,
-        "wins": 103,
-        "losses": 132,
-        "win_rate": 43.8,
+        "current_elo": 971.6,
+        "matches_played": 240,
+        "wins": 106,
+        "losses": 134,
+        "win_rate": 44.2,
         "history": [
           {
             "match_id": 290033617,
@@ -8305,6 +8305,36 @@
             "date": "2026-12-13T00:24:00+00:00",
             "won": true,
             "elo_after": 944.5
+          },
+          {
+            "match_id": 530236710,
+            "date": "2026-12-25T22:20:00+00:00",
+            "won": true,
+            "elo_after": 963.0
+          },
+          {
+            "match_id": 530243592,
+            "date": "2026-12-25T22:55:00+00:00",
+            "won": false,
+            "elo_after": 949.6
+          },
+          {
+            "match_id": 530255692,
+            "date": "2026-12-26T00:01:00+00:00",
+            "won": true,
+            "elo_after": 969.3
+          },
+          {
+            "match_id": 530261491,
+            "date": "2026-12-26T00:32:00+00:00",
+            "won": true,
+            "elo_after": 987.3
+          },
+          {
+            "match_id": 530268898,
+            "date": "2026-12-26T01:16:00+00:00",
+            "won": false,
+            "elo_after": 971.6
           }
         ]
       },
@@ -10460,10 +10490,10 @@
         ]
       },
       "zubair": {
-        "current_elo": 995.9,
-        "matches_played": 349,
-        "wins": 149,
-        "losses": 200,
+        "current_elo": 975.2,
+        "matches_played": 354,
+        "wins": 151,
+        "losses": 203,
         "win_rate": 42.7,
         "history": [
           {
@@ -12559,15 +12589,45 @@
             "date": "2026-12-13T00:24:00+00:00",
             "won": false,
             "elo_after": 995.9
+          },
+          {
+            "match_id": 530236710,
+            "date": "2026-12-25T22:20:00+00:00",
+            "won": false,
+            "elo_after": 977.3
+          },
+          {
+            "match_id": 530243592,
+            "date": "2026-12-25T22:55:00+00:00",
+            "won": true,
+            "elo_after": 992.5
+          },
+          {
+            "match_id": 530255692,
+            "date": "2026-12-26T00:01:00+00:00",
+            "won": false,
+            "elo_after": 974.4
+          },
+          {
+            "match_id": 530261491,
+            "date": "2026-12-26T00:32:00+00:00",
+            "won": false,
+            "elo_after": 958.0
+          },
+          {
+            "match_id": 530268898,
+            "date": "2026-12-26T01:16:00+00:00",
+            "won": true,
+            "elo_after": 975.2
           }
         ]
       },
       "l.inc": {
-        "current_elo": 937.4,
-        "matches_played": 337,
-        "wins": 158,
-        "losses": 179,
-        "win_rate": 46.9,
+        "current_elo": 966.0,
+        "matches_played": 342,
+        "wins": 161,
+        "losses": 181,
+        "win_rate": 47.1,
         "history": [
           {
             "match_id": 291066326,
@@ -14590,6 +14650,36 @@
             "date": "2026-12-13T00:24:00+00:00",
             "won": false,
             "elo_after": 937.4
+          },
+          {
+            "match_id": 530236710,
+            "date": "2026-12-25T22:20:00+00:00",
+            "won": true,
+            "elo_after": 956.2
+          },
+          {
+            "match_id": 530243592,
+            "date": "2026-12-25T22:55:00+00:00",
+            "won": false,
+            "elo_after": 943.1
+          },
+          {
+            "match_id": 530255692,
+            "date": "2026-12-26T00:01:00+00:00",
+            "won": true,
+            "elo_after": 963.1
+          },
+          {
+            "match_id": 530261491,
+            "date": "2026-12-26T00:32:00+00:00",
+            "won": true,
+            "elo_after": 981.4
+          },
+          {
+            "match_id": 530268898,
+            "date": "2026-12-26T01:16:00+00:00",
+            "won": false,
+            "elo_after": 966.0
           }
         ]
       },
@@ -17240,11 +17330,11 @@
         ]
       },
       "cheetah001": {
-        "current_elo": 1062.0,
-        "matches_played": 157,
-        "wins": 69,
-        "losses": 88,
-        "win_rate": 43.9,
+        "current_elo": 1045.8,
+        "matches_played": 161,
+        "wins": 71,
+        "losses": 90,
+        "win_rate": 44.1,
         "history": [
           {
             "match_id": 286642429,
@@ -18187,6 +18277,30 @@
             "date": "2026-09-19T23:39:00+00:00",
             "won": true,
             "elo_after": 1062.0
+          },
+          {
+            "match_id": 530243592,
+            "date": "2026-12-25T22:55:00+00:00",
+            "won": true,
+            "elo_after": 1073.4
+          },
+          {
+            "match_id": 530255692,
+            "date": "2026-12-26T00:01:00+00:00",
+            "won": false,
+            "elo_after": 1051.8
+          },
+          {
+            "match_id": 530261491,
+            "date": "2026-12-26T00:32:00+00:00",
+            "won": false,
+            "elo_after": 1031.9
+          },
+          {
+            "match_id": 530268898,
+            "date": "2026-12-26T01:16:00+00:00",
+            "won": true,
+            "elo_after": 1045.8
           }
         ]
       },
@@ -19328,11 +19442,11 @@
         ]
       },
       "neXus": {
-        "current_elo": 1002.3,
-        "matches_played": 155,
+        "current_elo": 983.5,
+        "matches_played": 156,
         "wins": 92,
-        "losses": 63,
-        "win_rate": 59.4,
+        "losses": 64,
+        "win_rate": 59.0,
         "history": [
           {
             "match_id": 389702425,
@@ -20263,6 +20377,12 @@
             "date": "2026-12-12T22:23:00+00:00",
             "won": false,
             "elo_after": 1002.3
+          },
+          {
+            "match_id": 530236710,
+            "date": "2026-12-25T22:20:00+00:00",
+            "won": false,
+            "elo_after": 983.5
           }
         ]
       },
